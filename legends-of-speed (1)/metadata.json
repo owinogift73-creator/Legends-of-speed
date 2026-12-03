@@ -1,0 +1,8 @@
+{
+  "name": "Legends of Speed",
+  "description": "Legends of Speed: race against 7 scaling rivals across meandering scenic circuits, earn podium coins, and unlock 15 progressively faster cars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
